@@ -103,7 +103,7 @@ export class ChatService {
       session.state = 'awaiting_details';
       return {
         type: 'question',
-        text: 'Great — please provide your full name, email, and phone separated by commas (e.g. John Doe, john@example.com, +1-555-0100)',
+        text: 'Great — please provide your full name, email, and phone separated by commas (e.g. Ankit Pawar, test@gmail.com, +910987654321)',
       };
     }
 

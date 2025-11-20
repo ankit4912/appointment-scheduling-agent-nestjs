@@ -219,8 +219,8 @@ Request Body (BookAppointmentDto):
 "start_time": "10:00",
 "patient": {
 "name": "Ankit Pawar",
-"email": "ankit@gmail.com",
-"phone": "+919967807682"
+"email": "test@gmail.com",
+"phone": "+910987654321"
 },
 "reason": "Checkup"
 }
@@ -233,8 +233,8 @@ Example Response:
 "start_time": "10:00",
 "patient": {
 "name": "Ankit Pawar",
-"email": "ankit@gmail.com",
-"phone": "+919967807682"
+"email": "test@gmail.com",
+"phone": "+910987654321"
 },
 "reason": "Checkup",
 "status": "confirmed",
@@ -302,13 +302,13 @@ Response:
 
 {
 "type": "question",
-"text": "Great — please provide your full name, email, and phone separated by commas (e.g. John Doe, john@example.com, +1-555-0100)"
+"text": "Great — please provide your full name, email, and phone separated by commas (e.g. Ankit Pawar, test@gmail.com, +910987654321)"
 }
 
 Step 5 – Patient Details
 {
 "user_id": "user_123",
-"message": "Ankit Pawar, ankit@gmail.com, +919967807682"
+"message": "Ankit Pawar, test@gmail.com, +910987654321"
 }
 
 Response:
@@ -321,8 +321,8 @@ Response:
 "start_time": "10:00",
 "patient": {
 "name": "Ankit Pawar",
-"email": "ankit@gmail.com",
-"phone": "+919967807682"
+"email": "test@gmail.com",
+"phone": "+910987654321"
 },
 "reason": "Checkup",
 "status": "confirmed",

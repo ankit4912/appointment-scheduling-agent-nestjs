@@ -25,7 +25,7 @@ export class PatientDto {
   email: string;
 
   @ApiProperty({
-    example: '+919967807682',
+    example: '+910987654321',
     description: 'Phone number of the patient',
   })
   @IsString()
